@@ -13,7 +13,7 @@ public class Principal {
 
         Contabilidad c1 = new Venta(250);
 
-        Contabilidad c2 = new Compra(100);
+        Contabilidad c2 = new Compra();
 
         c1.registrarMovimiento();
 

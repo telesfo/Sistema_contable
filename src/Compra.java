@@ -8,6 +8,7 @@
  * @author gnoe2
  */
 //hola noe
+//hola noe2
 public class Compra extends Movimiento implements Contabilidad {
 
     public Compra(double monto) {
